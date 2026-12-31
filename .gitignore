@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.env
+venv/
+.venv/
+.idea/
+.vscode/
+.ipynb_checkpoints/
+data_files/
+*.pkl
